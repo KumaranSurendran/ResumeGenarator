@@ -1,0 +1,40 @@
+JOHN DOE
+Software Engineer
+john.doe@email.com | (555) 123-4567 | linkedin.com/in/johndoe
+
+PROFESSIONAL SUMMARY
+Experienced software engineer with 5 years of experience in web development. Skilled in Python, JavaScript, and database management. Looking for new opportunities to grow and contribute to innovative projects.
+
+TECHNICAL SKILLS
+• Programming Languages: Python, JavaScript, Java, C++
+• Web Technologies: HTML, CSS, React, Node.js
+• Databases: MySQL, PostgreSQL, MongoDB
+• Tools: Git, Docker, AWS
+• Operating Systems: Windows, Linux, macOS
+
+PROFESSIONAL EXPERIENCE
+
+Senior Software Engineer | TechCorp Inc. | 2021 - Present
+• Developed and maintained web applications using Python and React
+• Collaborated with cross-functional teams to deliver high-quality software
+• Implemented database solutions and optimized query performance
+• Mentored junior developers and conducted code reviews
+
+Software Engineer | StartupXYZ | 2019 - 2021
+• Built responsive web applications using modern JavaScript frameworks
+• Worked on both frontend and backend development
+• Participated in agile development processes
+• Contributed to product planning and feature development
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Technology | 2015 - 2019
+
+PROJECTS
+• E-commerce Platform: Built a full-stack web application using Python and React
+• Task Management App: Developed a collaborative project management tool
+• Data Visualization Dashboard: Created interactive charts using JavaScript libraries
+
+CERTIFICATIONS
+• AWS Certified Developer Associate
+• Google Cloud Professional Developer
